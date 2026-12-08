@@ -1,0 +1,12 @@
+{
+  "name": "santos-presence",
+  "version": "1.0.0",
+  "description": "Rich Presence by SANTOS.COM.BR",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
